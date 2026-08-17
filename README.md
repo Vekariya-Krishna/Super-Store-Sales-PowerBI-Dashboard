@@ -194,11 +194,7 @@ From the dashboard, the following insights can be observed:
 
 ---
 
-## Dashboard Screenshot
 
-![Superstore Sales Dashboard](screenshots/sales-dashboard.png)
-
-The dashboard provides a single-page view of important sales KPIs, sales trends, categories, sub-categories, customer segments, shipping methods, payment modes, and geographical sales performance.
 
 
 ## Skills Demonstrated
